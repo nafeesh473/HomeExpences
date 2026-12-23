@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">HomeExpenses Manager</string>
+    <string name="app_full_name">HomeExpenses Manager</string>
+    <string name="welcome_title">HomeExpenses Manager</string>
+    <string name="welcome_subtitle">Track your personal and family household expenses 100% offline. All records stay safely on your phone.</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_mobile">Mobile Number</string>
+    <string name="btn_get_started">Create Profile &amp; Start</string>
+    <string name="mode_single">Single Mode</string>
+    <string name="mode_family">Family Mode</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">History</string>
+    <string name="nav_family">Family</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_add_expense">Add Expense</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_search">Search expenses</string>
+    <string name="cd_export_pdf">Export monthly report as PDF</string>
+    <string name="cd_welcome_illustration">Peaceful home expense ledger illustration</string>
+    <string name="cd_empty_illustration">Empty wallet and receipt illustration</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_toggle_pin">Toggle PIN lock</string>
+    <string name="offline_badge">100% Offline • Local SQLite</string>
+</resources>
