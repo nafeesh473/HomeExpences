@@ -1,18 +1,18 @@
 
-workflows:
-  homeexpenses-android:
-    name: HomeExpenses Manager Android Build
-    max_build_duration: 60
-    instance_type: mac_mini_m2
+scripts:
+  - name: Generate Debug Keystore
+    script: |
+      keytool -genkeypair \
+        -keystore debug.keystore \
+        -storepass android \
+        -alias androiddebugkey \
+        -keypass android \
+        -keyalg RSA \
+        -keysize 2048 \
+        -validity 10000 \
+        -dname "CN=Android Debug,O=Android,C=US"
 
-    environment:
-      java: 17
-
-    scripts:
-      - name: Build Android APK
-        script: |
-          chmod +x gradlew
-          ./gradlew assembleDebug
-
-    artifacts:
-      - app/build/outputs/apk/debug/*.apk
+  - name: Build Android APK
+    script: |
+      chmod +x gradlew
+      ./gradlew assembleDebug
